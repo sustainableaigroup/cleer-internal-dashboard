@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CLEER data explorer</title>
+  <link rel="icon" href="assets/SAIGFavicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="dashboard.css?v=d27382eb4005">
+  <meta name="robots" content="noindex, nofollow">
+  <script src="lock.js?v=3761d1e3f9e8" defer></script>
+</head>
+<body data-view="compare" data-prefix="" data-folder="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="assets/saig-logo.png" alt="Sustainable AI Group" width="175" height="62"></a>
+      <nav class="main-nav" aria-label="Dashboard">
+        <a href="index.html" data-nav="overview">Model comparison</a>
+        <a href="closed.html" data-nav="closed">Closed models</a>
+        <a href="open.html" data-nav="open">Open models</a>
+        <a href="compare.html" data-nav="compare">Compare releases</a>
+      </nav>
+      <details class="repository-menu">
+        <summary class="button">Repository</summary>
+        <div class="repository-popover">
+          <nav id="folder-nav" class="folder-nav" aria-label="Repository folders"></nav>
+          <a class="repository-all" href="folders/repository/index.html">All folders and files</a>
+          <div class="source-info"><a id="source-link" target="_blank" rel="noreferrer">Source commit</a><span id="build-date"></span></div>
+        </div>
+      </details>
+    </header>
+    <main id="main" tabindex="-1">
+      <header class="page-header"><div><h1 id="page-title">CLEER data explorer</h1><p id="page-description"></p></div><div class="header-actions"><button id="reset" class="button" hidden>Reset filters</button><button id="export" class="button primary" hidden>Export CSV</button></div></header>
+      <div id="content" class="content"><p>Loading repository data</p></div>
+      <noscript>Enable JavaScript to browse the data and compare configurations.</noscript>
+    </main>
+  </div>
+  <dialog id="details"><header class="dialog-header"><h2 id="dialog-title">Details</h2><button id="close-dialog" class="button">Close</button></header><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
